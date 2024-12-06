@@ -1,6 +1,6 @@
 # WSL2(Ubuntu22.04)
 ## Step#0: Install training environment as the author recommended
-refer to `Deep_Object_Pose/train/README.md`
+refer to `Deep_Object_Pose/train/README.md`  
 https://github.com/ph-chiu/Deep_Object_Pose/tree/master/train
 
 ## Step#1: Change packages version
